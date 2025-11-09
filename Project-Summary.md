@@ -1,22 +1,22 @@
 # Project Summary: Gift Wise
 
 ## Overview
-Gift Wise is a collaborative gift-giving SaaS application that helps users plan and coordinate gifts for holidays and special events. The platform prevents duplicate purchases, provides AI-powered gift suggestions, and enables seamless collaboration among multiple gift-givers.
+Gift Wise A collaborative SaaS tool for gift-giving, Gift Wise allows users to organize and plan presents for events such as Birthdays, Secret Santa's, and other holidays. The platform allows for smooth coordination between several gift-givers, avoids duplicate purchases, and offers AI-powered gift recommendations.
 
 ## Core Features
 
-**User & Recipient Management**: Users create profiles with personal information (age, hobbies, interests) that inform gift recommendations. Recipients are similarly profiled and assigned to events while gift ideas remain hidden from them.
+**User & Recipient Management**: In order to make gift recommendations, users fill out profiles with personal data such as age, interests, and hobbies. Gift ideas are kept secret from recipients, who are added to events when invited by the host of the event. 
 
-**Event Coordination**: Users create events (birthdays, holidays, etc.) with customizable attributes like dates, themes, and visibility settings. Multiple gift-givers can collaborate on events while maintaining surprise for recipients.
+**Event Coordination**: With customizable features like dates, themes, and visibility settings, users can create events (holidays, birthdays, etc.). It is possible for several gift-givers to work together on events while keeping the recipients surprised.
 
-**Gift Lifecycle Tracking**: The system manages the complete gift workflow—from initial ideas through delivery. Users maintain gift backlogs, track status (idea → purchased → wrapped → delivered), and monitor budgets at event and recipient levels.
+**Gift Lifecycle Tracking**: From the first concepts to delivery, the system oversees the entire gift workflow. Users track status (idea -> purchased -> wrapped -> delivered), keep track of gift backlogs, and keep an eye on event and recipient budgets.
 
-**AI-Powered Suggestions**: Integration with an LLM API provides personalized gift recommendations based on recipient profiles, event context, and seasonal relevance.
+**AI-Powered Suggestions**: By integrating with an LLM API, customized gift recommendations are generated according to recipient profiles, event context, and seasonality.
 
-**Collaboration Tools**: Comment threads enable gift-givers to discuss options and coordinate purchases without spoiling surprises.
+**Collaboration Tools**: Without giving away surprises, comment threads allow gift-givers to coordinate purchases and discuss options.
 
 ## Technical Stack
-Ruby on Rails application with PostgreSQL database, deployed on Heroku. Development follows Agile/Scrum methodology with BDD/TDD practices, comprehensive testing via RSpec and Cucumber, and coverage analysis.
+Heroku-deployed Ruby on Rails application with a PostgreSQL database. With BDD/TDD procedures, thorough testing using RSpec and Cucumber, and coverage analysis, development adheres to the Agile/Scrum methodology.
 
 ## Potential Enhancements
-Price comparison tools, direct messaging, recipient wish lists, and email notifications for upcoming events.
+Tools for comparing prices, email alerts for forthcoming events, recipient wish lists, and direct messaging.
