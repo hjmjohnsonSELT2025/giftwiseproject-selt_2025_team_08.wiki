@@ -9,3 +9,15 @@ Went over project requirements and deadlines. Drew screens of the app to lay out
 # 2025-11-05 After Class In-Person Meeting
 ## Attended by Johnny, Tyler, Brian, and Matt
 Initial meeting. Went over upcoming due dates and scheduled the next meeting to start working through user stories.
+
+***
+
+# 2025-11-12 After Class In-Person Meeting
+## Attended by Johnny, Tyler, Brian, and Matt
+Small meeting to discuss our availability and time to organize to further plan for the completion of Sprint 1
+
+***
+
+# 2025-11-13 Evening Bulk Meeting Over Teams
+## Attended by Johnny, Tyler, Brian, and Matt
+Meeting to discuss distribution of story points and project structure to complete sprint 1
