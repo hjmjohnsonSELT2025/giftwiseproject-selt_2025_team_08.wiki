@@ -1,3 +1,5 @@
+Database Tables
+<img width="440" height="440" alt="image" src="https://github.com/user-attachments/assets/845b60d3-4e8e-4789-973b-d0c82a067ca5" />
 
 Lofi Sketches of UI
 ![0f2ed22e-cc7e-46ab-8fa8-04a57e71763f](https://github.com/user-attachments/assets/7e8db287-95f3-4697-9561-1fd4de123e98)
