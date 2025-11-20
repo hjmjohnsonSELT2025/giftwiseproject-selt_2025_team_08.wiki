@@ -1,5 +1,23 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_08/wiki/Home)
 
+# 2025-11-20 Evening Bulk Meeting Over Teams
+## Attended by Tyler, Brian, and Matt
+Meeting to discuss goals and features for Sprint 2.
+Goals:
+- Set up GitHub CI with Sprint 1 content for Sprint 2
+- Contacts system and to search for, connect, and manage connect users.
+- Create overlay for Events system with placeholder format, including discussion page.
+- Once events page is created, setup 'Upcoming' events for user on event page.
+- Create dummy process for gift generation for users, with placeholder for API connection to LLM/AI (OpenAI or Gemini).
+Notes:
+- Coordinated expectations for meeting & development over break
+- Added UI Cleanup issue for Sprint 3
+- Focus on timing of events, preferably setting it up early.
+- Make sure adding in tests for features
+- Make sure to edit issue board as needed for development
+
+***
+
 # 2025-11-13 Evening Bulk Meeting Over Teams
 ## Attended by Johnny, Tyler, Brian, and Matt
 Meeting to discuss distribution of story points and project structure to complete sprint 1.
