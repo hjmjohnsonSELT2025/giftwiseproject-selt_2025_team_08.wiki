@@ -3,12 +3,14 @@
 # 2025-11-20 Evening Bulk Meeting Over Teams
 ## Attended by Tyler, Brian, and Matt
 Meeting to discuss goals and features for Sprint 2.
+
 Goals:
 - Set up GitHub CI with Sprint 1 content for Sprint 2
 - Contacts system and to search for, connect, and manage connect users.
 - Create overlay for Events system with placeholder format, including discussion page.
 - Once events page is created, setup 'Upcoming' events for user on event page.
 - Create dummy process for gift generation for users, with placeholder for API connection to LLM/AI (OpenAI or Gemini).
+
 Notes:
 - Coordinated expectations for meeting & development over break
 - Added UI Cleanup issue for Sprint 3
