@@ -1,1 +1,7 @@
-Init
+Sprint 2 focused on taking the basic screens we developed in Sprint 1, and implementing their behavior and functionality. Most notably, we implemented the ability to add contacts, create and manage events, and generate gift ideas through Gemini API. 
+
+During the development process, we encountered a sizeable obstacle. One of our team members was no longer enrolled in the course. The loss in man-power served as a challenge in the amount of work we'd all have to do, especially given this sprint was partially over Fall Break. Our team managed to meet before hand, and discussed our plan of attack. This allowed us to stay on top of everything to ensure we would meet our goals that we had laid out for the sprint. 
+
+We managed to get all the features we had set out for completed for Sprint 2. There were some features that we discovered would need to be addressed at some point during development; however, these were not super critical or necessarily relevant to our work on Sprint 2, so we made the decision to move them back for Sprint 3.
+
+Going into Sprint 3, we have set ourselves up to mainly focus on UI and UX. At this point, almost all of the functionality of the app is implemented. This will let us work together to design a frontend for the app that is consistent across the board and that is appealing to a wide range of users. Seeing as this is the final sprint cycle for the project, we won't have the option to push things off. We will be working harder earlier on in the sprint cycle to get the large ticket items taken care of, that way we can address smaller and less critical issues and concerns later, as time allows.
