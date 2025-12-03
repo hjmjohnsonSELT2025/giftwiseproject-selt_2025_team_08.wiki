@@ -1,5 +1,10 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_08/wiki/Home)
 
+# 2025-12-01 After Class Stand Up
+## Attended by Brian and Matt
+Met after class to briefly discuss plan for the week regarding work on Sprint 3. Went over the key issues we will need to address and work on to meet requirements. Tyler was not in class this day, and so was not able to attend our meeting.
+***
+
 # 2025-11-20 Evening Bulk Meeting Over Teams
 ## Attended by Tyler, Brian, and Matt
 Meeting to discuss goals and features for Sprint 2.
