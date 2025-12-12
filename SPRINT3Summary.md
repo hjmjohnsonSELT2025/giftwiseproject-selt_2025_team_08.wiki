@@ -1,0 +1,5 @@
+Sprint 3 focused on wrapping up all loose ends for the project requirements and then overhauling the entire apps front end design to be user friendly. 
+
+This sprint's development process went very smooth. At this point, the team was use to our workflow, and we were able to get the bulk of our work finished before the due date. We took the lessons we learned from the Sprint 1 and Sprint 2, and managed to better pace ourselves and assign work. The team continued to communicate regularly and punctually, which both led to further our success. 
+
+We managed to get all the features we had set out for completed for Sprint 3. Although we have met all of the requirements for the project, as defined on the spec document, there is still several areas of the project that could use major improvements or quality of life updates. What we have designed serves as a viable product. Given the time constraint the project had on it, the team is more than proud of the results our work produced.
