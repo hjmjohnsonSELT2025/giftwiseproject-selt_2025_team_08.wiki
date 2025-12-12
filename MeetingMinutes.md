@@ -1,4 +1,29 @@
 [Home](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_08/wiki/Home)
+# 2025-12-11 Evening Meeting
+## Attended by Brian and Matt
+Worked together to finish up the last remaining issues and pair programmed to address some errors we were getting on one of our features. Tyler was not available.
+***
+
+# 2025-12-10 After Class Stand Up
+## Attended by Brian and Matt
+Met after class to communicate work we finished, current issues/bottlenecks, and discuss what we plan to do before our next stand up. Briefly discussed our plan going into the final weekend, specifically with regards to the presentation. Tyler was not in class this day, and so was not able to attend our meeting.
+***
+
+# 2025-12-08 After Class Stand Up
+## Attended by Brian and Matt
+Met after class to communicate work we finished, current issues/bottlenecks, and discuss what we plan to do before our next stand up. Tyler was not in class this day, and so was not able to attend our meeting.
+***
+
+# 2025-12-05 After Class Stand Up
+## Attended by Brian and Matt
+Met after class to communicate work we finished, current issues/bottlenecks, and discuss what we plan to do before our next stand up. Tyler was not in class this day, and so was not able to attend our meeting.
+***
+
+
+# 2025-12-03 After Class Stand Up
+## Attended by Brian and Matt
+Met after class to communicate work we finished, current issues/bottlenecks, and discuss what we plan to do before our next stand up. Tyler was not in class this day, and so was not able to attend our meeting.
+***
 
 # 2025-12-01 After Class Stand Up
 ## Attended by Brian and Matt
